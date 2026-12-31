@@ -26,7 +26,7 @@
 
 **Why is my NID a different number?** The portal uses the 10-digit smart NID; the 17-digit old NID is the same person. Check the smart card.
 
-**Missed the deadline?** File anyway; extra tax applies after 31 Dec; earlier years go through the circle or a practitioner.
+**Missed the deadline?** File anyway; extra tax applies after 31 Dec; earlier years go through the circle or a practitioner. Costs and order of work: `late-and-missing-years.md`.
 
 **My spouse has a TIN but skipped some years.** Each missed year is its own late return. In the portal a nil-income late year showed Tk 5,000 payable under section 174; confirm the amount on that year's Tax & Payment page. A year the portal does not offer is filed on paper at the circle. File the current year on time first, and start it from the last return actually filed.
 
