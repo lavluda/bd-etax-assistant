@@ -2,7 +2,7 @@
 
 Verify against the portal each year; the portal's computation is final.
 
-Source for figures marked (p. N): NBR Income Tax Paripatra 2026-2027, dated 2 September 2026, page numbers as printed. It explains the Finance Act 2026 changes.
+Source for figures marked (p. N): NBR Income Tax Paripatra 2026-2027, dated 2 September 2026, page numbers as printed. It explains the Finance Act 2026 changes; the figures below were also checked against the Finance Act 2026 gazette of 30 June 2026 (sections 78, 170, 170A, 174, 175, Sixth Schedule and Schedule 2).
 
 ## Terms
 - **Income year**: 1 July to 30 June. **Assessment/tax year**: the following July-June, when you file.
@@ -76,7 +76,7 @@ Net wealth surcharge, on the tax computed on income (p. 8):
 | Above 20 crore to 50 crore | 30% |
 | Above 50 crore | 35% |
 
-Environmental surcharge (p. 9-10): only for a second and further motor car, per car per year: up to 1500 cc Tk 25,000; 1501-2000 cc Tk 50,000; 2001-2500 cc Tk 75,000; 2501-3000 cc Tk 1,50,000; 3001-3500 cc Tk 2,00,000; above 3500 cc Tk 3,50,000. The car with the lowest rate is left out. Electric cars are not charged from 2026-27. "Motor car" here excludes motorcycles, buses, trucks, pickups, auto-rickshaws and taxis. It is collected at registration or fitness renewal and cannot be adjusted or refunded.
+Environmental surcharge (p. 9-10): only for a second and further motor car, per car per year: up to 1500 cc Tk 25,000; 1501-2000 cc Tk 50,000; 2001-2500 cc Tk 75,000; 2501-3000 cc Tk 1,50,000; 3001-3500 cc Tk 2,00,000; above 3500 cc Tk 3,50,000. The car with the lowest rate is left out. The paripatra adds that electric cars are not charged from 2026-27. "Motor car" here excludes motorcycles, buses, trucks, pickups and auto-rickshaws. It is collected at registration or fitness renewal and cannot be adjusted or refunded.
 
 ## Foreign and freelance income (Sixth Schedule Part 1)
 - Paragraph 21: from 1 July 2026 the item "IT freelancing" is replaced by "freelancing and content creation" (p. 135).
@@ -85,3 +85,33 @@ Environmental surcharge (p. 9-10): only for a second and further motor car, per 
 
 ## Asset statement (IT-10B) required when
 Shareholder director, motor car owner, house/apartment in city corporation, assets abroad, public servant, or wealth above the threshold. Assets at cost, own share only for joint property, include spouse (non-taxpayer) and minor children.
+
+## Other Finance Act 2026 changes that affect individuals
+Read from the gazette of 30 June 2026; (g. N) is the gazette page. The Act prints only the amending words, so read the section in the Income Tax Act 2023 before relying on a line.
+
+Returns and assessment
+- A delayed return (section 174) goes to assessment by the tax officer under section 183, not self-assessment (g. 20382). Exception: a voluntary delayed return with no income other than salary and financial assets, and tax paid, gets an acknowledgement (section 212(2A), g. 20391).
+- Interest under section 162 is 50% higher when a delayed return is filed after the tax year (g. 20371).
+- Revised return showing more exempt or reduced-rate income than the original: the increase is added to "income from other sources". This does not apply to Sixth Schedule Part 1 paragraphs 4, 5, 6, 7, 8, 17 and 35 or to the salary exemption (section 67(15), g. 20355).
+- The tax officer may demand an asset statement or lifestyle expense statement by notice; failing to file it makes the return incomplete (sections 167(7)-(8), 168(2)-(3), g. 20374-75).
+- Undisclosed income, expense or asset older than six tax years is treated as arising in that sixth year (section 212(4), g. 20391).
+- Refund on a self-assessment return: processed within 120 days and paid by electronic transfer to the bank account in the return; other refunds within 60 days of the online application (section 215(3), g. 20391).
+- Appeal against an assessment needs 1% of the disputed tax difference paid first (section 286(5), g. 20396).
+- Books and documents must be kept for 6 years by taxpayers other than companies (new section 72A, g. 20357).
+
+Loans, gifts, gold
+- An individual who takes more than Tk 5,00,000 in total as advance, loan or deposit by crossed cheque or bank transfer from anyone other than a bank, finance or leasing company, and does not repay it within 6 years after that income year, is taxed on it as "income from other sources" in the following year; a later repayment is deducted in the year repaid (section 67(13), g. 20355).
+- A loan from spouse, own brother or sister, parents or children that is later waived or turned into a gift is added as an exception in section 67(8), provided both parties' returns show it (g. 20354).
+- Gain on selling personal gold, silver, ornaments, gems, metal coins, precious metals, paintings, antiques or club membership is a capital gain (section 58(4), g. 20352); the rate for gold, silver, ornaments, gems, coins and precious metals is 5% (Seventh Schedule, g. 20405). A jeweller buying such items deducts 0.5% of the price from the seller (new section 112A, g. 20360).
+
+Tax deducted or collected
+- Dividend from a Bangladeshi company to a resident: 15% for an individual, 20% for others (section 117, g. 20360).
+- Lottery, crossword, card game, online game winnings: 25% (section 118, g. 20360).
+- Advance tax on a private motor car, per year (section 153, g. 20368-69): up to 1500 cc Tk 25,000; 1501-2000 cc Tk 50,000; 2001-2500 cc Tk 75,000; 2501-3000 cc Tk 2,00,000; 3001-3500 cc Tk 2,50,000; 3501-4500 cc Tk 4,00,000; above 4500 cc Tk 5,00,000; microbus and double-cabin pickup Tk 40,000. Electric: up to 200 kW Tk 25,000; 201-300 kW Tk 50,000; 301-400 kW Tk 75,000; above 400 kW Tk 1,00,000. It is advance tax, credited in the return.
+- Rent: 10% of the year-end balance of a refundable or adjustable deposit or advance is treated as rental income; a non-refundable premium is rental income, spread at the taxpayer's option over the lease term or 5 years, whichever is less (section 39(3)-(4), g. 20346). Vacancy allowance needs electricity bills (section 37, g. 20345-46).
+
+Not changed by this Act
+- Section 24 and the First Schedule (special tax treatment of undisclosed investment) are not amended or repealed anywhere in the Finance Act 2026. Whether a scheme is open is a separate question: check the Act as it stands.
+- Sixth Schedule Part 1 paragraph 17 (foreign remittance) is not amended.
+
+Commencement: the income tax clauses take effect on 1 July 2026 (g. 20433); rates and surcharges are fixed for tax years 2026-27 to 2030-31 (clause 160, g. 20407). The Act does not say in so many words which assessment year each other amendment first applies to.
